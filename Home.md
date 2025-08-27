@@ -1,1 +1,1 @@
-Welcome to the celinedreformed.de wiki!
+The only page under here is the design page, navigate to it on the right
